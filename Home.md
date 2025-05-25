@@ -182,7 +182,7 @@ unificado = pd.merge(mediciones, suelo, on='id')
 ```
 ## 4.1 Descripción de las visualizaciones generadas
   
-![](tree/main/img/pgwalker.png)  
+![](blob/main/img/pgwalker.png)  
 Variación de la temperatura del suelo a una altura de 250 cm por región.  
   
 ---
