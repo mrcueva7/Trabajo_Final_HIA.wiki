@@ -72,7 +72,7 @@ El dataset utilizado se obtuvo de la siguiente API: https://open-meteo.com/en/do
 
 El dataset generado posee 11794 registros por 12 columnas de datos que contienen 2 mediciones diarias (00:00 & 12:00) entre el 1 de enero del 2021 hasta el 19 de mayo de 2025, que se detalla a continuación:
 
-### <center>DICCIONARIO DE DATOS DEL ARCHIVO “DS_Mediciones_Clima.csv” </center>
+**<center>DICCIONARIO DE DATOS DEL ARCHIVO “DS_Mediciones_Clima.csv” </center>**
 
 |    Nombre Columna    | Tipo de dato |                                               Descripción                                               |
 |----------------------|:------------:|---------------------------------------------------------------------------------------------------------|
@@ -91,7 +91,7 @@ El dataset generado posee 11794 registros por 12 columnas de datos que contienen
 
   
   
-### <center>COORDENADAS DE LAS MEDICIONES </center>
+**<center>COORDENADAS DE LAS MEDICIONES </center>**
 
 |    Latitud         | Longitud           | Elevación (metros) |  Descripción  |
 |:------------------:|:------------------:|:------------------:|---------------|
@@ -137,7 +137,7 @@ conn.close()
 ```
 El archivo 'DS_Mediciones_Suelo.csv', támbien fue generado desde la API mencionada anteriormente, esta base de datos 'BD_Mediciones_suelo.sqlite' contiene una tabla  'Mediciones_suelo', con 11794 registros y 6 columnas que son, :
 
-### <center>DICCIONARIO DE DATOS DE LA TABLA 'Mediciones_suelo' </center>
+**<center>DICCIONARIO DE DATOS DE LA TABLA 'Mediciones_suelo' </center>**
 
 |    Nombre Columna    | Tipo de dato |                    Descripción                     |
 |----------------------|:------------:|----------------------------------------------------|
@@ -182,8 +182,32 @@ unificado = pd.merge(mediciones, suelo, on='id')
 ```
 ## 4.1 Descripción de las visualizaciones generadas
   
-![](blob/main/img/pgwalker.png)  
+![](https://github.com/mrcueva7/Trabajo_Final_HIA/blob/main/img/pgwalker.png)  
 Variación de la temperatura del suelo a una altura de 250 cm por región.  
+  
+![](https://github.com/mrcueva7/Trabajo_Final_HIA/blob/main/img/pgwalker2.png)  
+Variación de la temperatura del suelo a una altura de 250 cm por región.  
+  
+![](https://github.com/mrcueva7/Trabajo_Final_HIA/blob/main/img/matplot.png)  
+Relación entre la temperatura y la lluvia, a mayor temperatura, menos lluvia.  
+  
+![](https://github.com/mrcueva7/Trabajo_Final_HIA/blob/main/img/matplot2.png)  
+Clasificación de la temperatura por región del país.  
+  
+![](https://github.com/mrcueva7/Trabajo_Final_HIA/blob/main/img/matplot3.png)  
+En estos gráficos muestran un histograma por cada columna del dataframe para verificar el sesgo de información por cada dato.  
+  
+![](https://github.com/mrcueva7/Trabajo_Final_HIA/blob/main/img/Boken1.png)  
+En este gráfico de dispersión muestra la relación entre la cantidad de lluvia y la temperatura a 2m.  
+  
+![](https://github.com/mrcueva7/Trabajo_Final_HIA/blob/main/img/Boken2.png)  
+En este gráfico de dispersión visualiza ciertos rangos de temperatura en los que hay una mayor concentración de radiación  
+  
+![](https://github.com/mrcueva7/Trabajo_Final_HIA/blob/main/img/Boken3.png)  
+De los 11K registros que existe, este grafico muestra el 20% de la data para ver la relación que tiene la humedad relativa vs la humedad del suelo.  
+  
+![](https://github.com/mrcueva7/Trabajo_Final_HIA/blob/main/img/Boken4.png)  
+Tenemos un gráfico interactivo donde podemos apreciar la concentración de datos con las variables (Temperatura Suelo 7 cm, Humedad Suelo 7 cm, Velocidad Viento 10m, Presión Superficie). 
   
 ---
 # 5. Conclusiones
