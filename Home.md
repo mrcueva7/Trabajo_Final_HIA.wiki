@@ -181,7 +181,10 @@ suelo = pd.read_sql("SELECT * FROM Mediciones_suelo", con=conn)
 unificado = pd.merge(mediciones, suelo, on='id')
 ```
 ## 4.1 Descripción de las visualizaciones generadas
-
+  
+![](img/pgwalker.png)  
+Variación de la temperatura del suelo a una altura de 250 cm por región.  
+  
 ---
 # 5. Conclusiones
 Es indispensable partir de una dataset con información limpia para que no generen problemas al momento de tratar,  analizar y graficar la data.  
